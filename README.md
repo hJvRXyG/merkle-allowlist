@@ -34,6 +34,7 @@ allowlist.claim(proof, allowlist.leafFor(msg.sender));
 - Claiming twice from the same leaf reverts.
 - Pausing only blocks new claims; existing records stay readable.
 - `claimRecord` and `claimRecords` are view helpers for dashboards.
+- Proofs must use the same sorted-pair convention as the contract.
 
 ## Tests and checks
 
